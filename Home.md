@@ -1,0 +1,1 @@
+Can you please provide example how to use it in a dummy akka-http application , Can it be used without spray dependency  ? 
